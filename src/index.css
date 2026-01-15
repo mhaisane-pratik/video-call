@@ -1,0 +1,244 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* GLOBAL */
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* LAYOUT */
+.app-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.app-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #1e293b, #020617);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 230px;
+  background: #020617;
+  padding: 20px;
+  color: white;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  color: #cbd5f5;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #1e293b;
+}
+
+/* HEADER */
+.header {
+  height: 60px;
+  background: rgba(15, 23, 42, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.user-badge {
+  background: #4f46e5;
+  padding: 8px 12px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* DASHBOARD */
+.page {
+  padding: 30px;
+}
+
+.actions {
+  margin: 20px 0;
+}
+
+.actions button {
+  background: #4f46e5;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: rgba(30, 41, 59, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* LOGIN */
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e293b, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: #020617;
+  padding: 35px;
+  width: 350px;
+  border-radius: 10px;
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: none;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CHAT */
+.chat-layout {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.chat-list {
+  width: 280px;
+  background: #020617;
+}
+
+.chat-item {
+  padding: 15px;
+  border-bottom: 1px solid #1e293b;
+  cursor: pointer;
+}
+
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+}
+
+.msg {
+  padding: 10px 14px;
+  margin: 10px 0;
+  max-width: 60%;
+  border-radius: 8px;
+}
+
+.sent {
+  background: #4f46e5;
+  margin-left: auto;
+}
+
+.received {
+  background: #1e293b;
+}
+/* JOIN */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* MEETING ROOM */
+.meeting-room {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 60px);
+}
+
+.meeting-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.video-tile {
+  background: #020617;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #4f46e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin: 0 auto 10px;
+}
+
+.meeting-controls {
+  height: 80px;
+  background: #020617;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.meeting-controls button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+}
